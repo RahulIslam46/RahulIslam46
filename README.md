@@ -14,7 +14,7 @@
 ### 🧑‍💻 About Me
 
 - 🎓 Final-year **CSE undergraduate** @ [HSTU](https://hstu.ac.bd), Dinajpur, Bangladesh — CGPA **3.48**
-- 🚀 **Co-founder & Full-Stack Developer** of [**OddhoyonAI (অধ্যয়ন)**](https://oddhoyonai.com) — AI-powered exam prep platform for SSC / HSC / university admission students in Bangladesh
+- 🚀 **Full-Stack Developer** of [**OddhoyonAI (অধ্যয়ন)**](https://oddhoyonai.com) — AI-powered exam prep platform for SSC / HSC / university admission students in Bangladesh
 - 🤖 Researching **LLM-as-a-Judge** for automated grading of Bangla handwritten CQ answers
 - 🌱 Currently deep-diving into **systems programming**, **database internals**, and **distributed systems**
 - 💬 Ask me about: **Node.js, PostgreSQL, Backend Architecture, AI/ML**
